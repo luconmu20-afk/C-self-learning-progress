@@ -1,1 +1,24 @@
+#include <iostream>
+#include <string>
+using namespace std;
+class  student
+{
+private :
+int age ;
+string name;
+double sorce;
+public :
+string university;
 
+student (){
+   this-> age = 0;
+   this -> name = "unknow";
+   this -> sorce = 0;
+}
+}
+   
+int main(){
+ student *p = new student[2];
+ p[0] = student();
+ p[1] = student();
+}
