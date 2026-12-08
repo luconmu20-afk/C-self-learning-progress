@@ -16,21 +16,45 @@ age(0),name("unknown"),sorce(0.0)
 // declare member function
 void input();
 void display();
+bool Is_name(string target);
 };
 void student::input(){
 cout<<"please input your age"<<endl;
 cin>>age;
 cout<<"please input your name"<<endl;
 cin>>name;
+cout<<"please input your sorce"<<endl;
+cin>>sorce;
 }
-void display(){
-cout<<"my name is "<<name<<＂ i am "<<age<<" years old";
+void student::display(){
+cout<<"my name is "<<name<<" i am "<<age<<" years old ."<<"my sorce is "<<sorce<<endl;
+}
+//search function
+bool student::Is_name(string target){
+   return name==target;
 }
   
 int main(){
+string target ;
  student *p = new student[2];
-p[0].input();
-p[0].display;
+
+for(int i=0;i<2;i++){
+   p[i].input();
+   p[i].display();
+}
+cout<<"what is your name?"<<endl;
+cin>>target;
+for (int i=0;i<2;i++){
+   if (p[i].Is_name(target)){
+      p[i].display();
+   }
+   else{
+      cout<<"unkonw or invaild input";
+      //多输了 unknow
+   }
+}
+
+
 delete[] p;
 return 0;
 }
