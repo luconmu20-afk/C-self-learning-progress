@@ -10,11 +10,9 @@ double sorce;
 public :
 string university;
 
-student (){
-   this-> age = 0;
-   this -> name = "unknow";
-   this -> sorce = 0;
-}
+student() : 
+age(0),name("unknown"),sorce(0.0)
+{}
 }
    
 int main(){
