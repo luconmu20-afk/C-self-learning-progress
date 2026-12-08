@@ -14,10 +14,20 @@ student() :
 age(0),name("unknown"),sorce(0.0)
 {}
 // declare member function
+void input();
+void display();
 };
+void student::input(){
+cout<<"please input your age"<<endl;
+cin>>age;
+cout<<"please input your name"<<endl;
+cin>>name;
+}
   
 int main(){
  student *p = new student[2];
+p[0].input();
+p[0].display;
 delete[] p;
 return 0;
 }
