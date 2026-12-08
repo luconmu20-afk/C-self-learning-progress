@@ -13,6 +13,7 @@ string university;
 student() : 
 age(0),name("unknown"),sorce(0.0)
 {}
+// declare member function
 };
   
 int main(){
