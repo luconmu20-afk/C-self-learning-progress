@@ -23,6 +23,9 @@ cin>>age;
 cout<<"please input your name"<<endl;
 cin>>name;
 }
+void display(){
+cout<<"my name is "<<name<<＂ i am "<<age<<" years old";
+}
   
 int main(){
  student *p = new student[2];
