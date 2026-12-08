@@ -13,10 +13,10 @@ string university;
 student() : 
 age(0),name("unknown"),sorce(0.0)
 {}
-}
-   
+};
+  
 int main(){
  student *p = new student[2];
- p[0] = student();
- p[1] = student();
+delete[] p;
+return 0;
 }
