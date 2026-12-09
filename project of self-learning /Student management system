@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 class  student
 {
@@ -35,11 +36,16 @@ bool student::Is_name(string target){
 }
   
 int main(){
+int number;
 string target ;
- student *p = new student[2];
+ vector<student> students;
 bool found = false;
-
-for(int i=0;i<2;i++){
+cout<<"how many member do you want to store?";
+cin>>number;
+for (int i=0;i<number;i++){
+cout<<"student name";
+}
+for(int i=0;i<number;i++){
    p[i].input();
    p[i].display();
 }
@@ -56,8 +62,5 @@ if(found==false){
 cout<<"invalid input or unknown";
 }
 }
-
-
-delete[] p;
 return 0;
 }
