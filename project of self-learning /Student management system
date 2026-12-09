@@ -37,7 +37,7 @@ bool student::Is_name(string target){
 int main(){
 string target ;
  student *p = new student[2];
-bool found = true;
+bool found = false;
 
 for(int i=0;i<2;i++){
    p[i].input();
@@ -49,10 +49,12 @@ cin>>target;
 for (int i=0;i<2;i++){
    if (p[i].Is_name(target)==true){
       p[i].display();
-found = false;
+found = true;
    }
    }
+if(found==false){
 cout<<"invalid input or unknown";
+}
 }
 
 
