@@ -45,10 +45,10 @@ for(int i=0;i<2;i++){
 cout<<"what is your name?"<<endl;
 cin>>target;
 for (int i=0;i<2;i++){
-   if (p[i].Is_name(target)){
+   if (p[i].Is_name(target)=true){
       p[i].display();
    }
-   else{
+   if (p[i].Is_name(target=false){
       cout<<"unkonw or invaild input";
       //多输了 unknow
    }
