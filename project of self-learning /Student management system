@@ -52,7 +52,7 @@ for (int i=0;i<2;i++){
 found = false;
    }
    }
-cout<<"invalid input or unknown"
+cout<<"invalid input or unknown";
 }
 
 
