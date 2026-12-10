@@ -61,5 +61,16 @@ if(found==false){
 cout<<"invalid input or unknown";
 }
 }
+cout<<"do you want to delet"<<endl;
+if(cin==yes){
+string name;
+if (student[i].Is_name(name)==true){
+      students.display();
+students.erase(students.begin())
+found = true;
+   }
+}
+
+}
 return 0;
 }
