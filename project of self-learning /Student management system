@@ -60,7 +60,6 @@ found=true;
 if(found==false){
 cout<<"invalid input or unknown";
 }
-}
 cout<<"do you want to delet"<<endl;
 string door;
 cin>>door;
