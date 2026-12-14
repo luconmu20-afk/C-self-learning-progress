@@ -54,7 +54,7 @@ cin>>target;
 for (int i=0;i<students.size();i++){
    if (students[i].Is_name(target)==true){
       students[i].display();
-found;
+found=true;
    }
    }
 if(found==false){
@@ -69,12 +69,12 @@ string name;
 for (int i=0;i<students.size();i++)
 if (students[i].Is_name(name)){
       students[i].display();
-students.erase(students.begin()+i)
+students.erase(students.begin()+i);
+cout<<"success"
 break;
    }
 }
 if (door =="no"){
 return 0;}
-}
 return 0;
 }
