@@ -18,6 +18,7 @@ age(0),name("unknown"),sorce(0.0)
 void input();
 void display();
 bool Is_name(string target);
+void updatestudents;
 };
 void student::input(){
 cout<<"please input your age"<<endl;
@@ -33,6 +34,21 @@ cout<<"my name is "<<name<<" i am "<<age<<" years old ."<<"my sorce is "<<sorce<
 //search function
 bool student::Is_name(string target){
    return name==target;
+}
+//
+void student::updatestudents(){
+cout<<input you update age<<"\n";
+int new_age;
+cin>>new_age;
+age=new_age;
+string new_name;
+cout<<"input your update name"<<"\n";
+cin>>new_name;
+name==new_name;
+cout<<"input update sorce";
+double new_sorce;
+cin>>new_sorce;
+sorce = new_sorce;
 }
   
 int main(){
@@ -74,7 +90,24 @@ cout<<"success"
 break;
    }
 }
+
+// update block
 if (door =="no"){
-return 0;}
+cout<<"student not found";}
+string update;
+cin>>update;
+if(update=="yes"){
+for(int i=0;i<students.size();i++){
+cout<<"input name";
+cin>>name;
+if(students[i].is_name(name)){
+students[i].updatestudents();
+break;
+}
+}
+}
+if (update!="yes"){
+cout<<"done";
+}
 return 0;
 }
